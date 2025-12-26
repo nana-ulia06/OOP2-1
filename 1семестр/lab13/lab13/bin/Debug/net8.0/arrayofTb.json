@@ -1,0 +1,30 @@
+[
+  {
+    "Title": "Algebra Basics",
+    "Author": "BelSTU",
+    "PublicYear": 2022,
+    "PublicHouse": "Library BelSTU",
+    "Genre": "Education"
+  },
+  {
+    "Title": "Physics 101",
+    "Author": "BelSTU",
+    "PublicYear": 2022,
+    "PublicHouse": "Library BelSTU",
+    "Genre": "Science"
+  },
+  {
+    "Title": "World History",
+    "Author": "BelSTU",
+    "PublicYear": 2022,
+    "PublicHouse": "Library BelSTU",
+    "Genre": "History"
+  },
+  {
+    "Title": "C# Basics",
+    "Author": "BelSTU",
+    "PublicYear": 2022,
+    "PublicHouse": "Library BelSTU",
+    "Genre": "Technology"
+  }
+]

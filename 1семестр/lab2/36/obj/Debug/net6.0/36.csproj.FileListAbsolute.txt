@@ -1,0 +1,14 @@
+D:\Университет\2 курс\ООП\lab2\36\bin\Debug\net6.0\36.exe
+D:\Университет\2 курс\ООП\lab2\36\bin\Debug\net6.0\36.deps.json
+D:\Университет\2 курс\ООП\lab2\36\bin\Debug\net6.0\36.runtimeconfig.json
+D:\Университет\2 курс\ООП\lab2\36\bin\Debug\net6.0\36.dll
+D:\Университет\2 курс\ООП\lab2\36\bin\Debug\net6.0\36.pdb
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\36.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\36.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\36.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\36.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\36.dll
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\refint\36.dll
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\36.pdb
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\36.genruntimeconfig.cache
+D:\Университет\2 курс\ООП\lab2\36\obj\Debug\net6.0\ref\36.dll

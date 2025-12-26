@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataContainer xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Addresses>
+    <Address>
+      <Country>беларусь</Country>
+      <City>минск</City>
+      <District>первомайский</District>
+      <Street>советская</Street>
+      <HouseNumber>4</HouseNumber>
+      <BuildingNumber>4</BuildingNumber>
+      <ApartNumber>20</ApartNumber>
+    </Address>
+    <Address>
+      <Country>беларусь</Country>
+      <City>минск</City>
+      <District>первомайский</District>
+      <Street>советская</Street>
+      <HouseNumber>4</HouseNumber>
+      <BuildingNumber>4</BuildingNumber>
+      <ApartNumber>20</ApartNumber>
+    </Address>
+    <Address>
+      <Country>беларусь</Country>
+      <City>минск</City>
+      <District>первомайский</District>
+      <Street>советская</Street>
+      <HouseNumber>4</HouseNumber>
+      <BuildingNumber>4</BuildingNumber>
+      <ApartNumber>20</ApartNumber>
+    </Address>
+    <Address>
+      <Country>беларусь</Country>
+      <City>минск</City>
+      <District>ленинский</District>
+      <Street>белорусская</Street>
+      <HouseNumber>21</HouseNumber>
+      <BuildingNumber>1</BuildingNumber>
+      <ApartNumber>100</ApartNumber>
+    </Address>
+    <Address>
+      <Country>беларусь</Country>
+      <City>минск</City>
+      <District>мостовский</District>
+      <Street>широкая</Street>
+      <HouseNumber>1</HouseNumber>
+      <BuildingNumber>1</BuildingNumber>
+      <ApartNumber>1</ApartNumber>
+    </Address>
+    <Address>
+      <Country>норвегия</Country>
+      <City>осло</City>
+      <District>ленинский</District>
+      <Street>лизы</Street>
+      <HouseNumber>197</HouseNumber>
+      <BuildingNumber>5</BuildingNumber>
+      <ApartNumber>100</ApartNumber>
+    </Address>
+    <Address>
+      <Country>россия</Country>
+      <City>тюмень</City>
+      <District>морозный</District>
+      <Street>ленина</Street>
+      <HouseNumber>11</HouseNumber>
+      <BuildingNumber>1</BuildingNumber>
+      <ApartNumber>1</ApartNumber>
+    </Address>
+    <Address>
+      <Country>беларусь</Country>
+      <City>минск</City>
+      <District>ленинский</District>
+      <Street>белорусская</Street>
+      <HouseNumber>21</HouseNumber>
+      <BuildingNumber>7</BuildingNumber>
+      <ApartNumber>13</ApartNumber>
+    </Address>
+    <Address>
+      <Country>беларусь</Country>
+      <City>мосты</City>
+      <District>мостовский</District>
+      <Street>широкая</Street>
+      <HouseNumber>9</HouseNumber>
+      <BuildingNumber>1</BuildingNumber>
+      <ApartNumber>1</ApartNumber>
+    </Address>
+  </Addresses>
+  <Developers>
+    <Developer>
+      <Name>бел билдинг</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>советская 34</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>бел билдинг</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>советская 34</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>бел билдинг</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>советская 34</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>интерпрайс</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>советская 34</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>бел билдинг</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>ул белорусская 21</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>бел билдинг</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>ул белорусская 21</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>рашн строй</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>москва ул ленина 23</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>бел строй</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>минск ул влксм 45</LawyerAddress>
+    </Developer>
+    <Developer>
+      <Name>бел строй</Name>
+      <Type>ОАО</Type>
+      <LawyerAddress>белорусская 21</LawyerAddress>
+    </Developer>
+  </Developers>
+</DataContainer>

@@ -1,0 +1,286 @@
+using System.Windows;
+using Microsoft.EntityFrameworkCore;
+using System.ComponentModel.DataAnnotations.Schema;
+using Windows.ApplicationModel.Appointments.AppointmentsProvider;
+using static bookShop.BookCard;
+using System.Linq;
+using System.Windows.Input;
+using Microsoft.Identity.Client;
+
+namespace bookShop
+{
+    /// <summary>
+    /// Логика взаимодействия для Window1.xaml
+    /// </summary>
+    public partial class Window1 : Window
+    {
+        private MainWindow mainWindow;
+        public Window2 favoritesWindow;
+
+        private string _userRole;
+        public static RoutedUICommand EditBookCommand { get; private set; }
+        static Window1()
+        {
+            EditBookCommand = new RoutedUICommand(
+                "Редактировать книгу",
+                "EditBookCommand",
+                typeof(Window1)
+            );
+        }
+        public Window1(MainWindow parentWindow, Window2 existWindow, string userRole)
+        {
+            InitializeComponent();
+            mainWindow = parentWindow;
+            favoritesWindow = existWindow ?? new Window2(parentWindow, this);
+            _userRole = userRole;
+            ConfigureAccess();
+            LoadBooks();
+
+            CommandBinding editBookBinding = new CommandBinding(
+                EditBookCommand,
+                EditBookExecuted,
+                EditBookCanExecute
+            );
+            this.CommandBindings.Add(editBookBinding);
+        }
+        public void ConfigureAccess()
+        {
+            if (_userRole == "user")
+            {
+                ButtonPanel.Visibility = Visibility.Collapsed;
+                add.IsEnabled = false;
+                remove.IsEnabled = false;
+                edit.IsEnabled = false;
+            }
+            else if (_userRole == "admin")
+            {
+                ButtonPanel.Visibility = Visibility.Visible;
+                add.IsEnabled = true;
+                remove.IsEnabled = true;
+                edit.IsEnabled = true;
+            }
+        }
+        public class Book
+        {
+            [Column("book_id")]
+            public int BookId { get; set; }
+            [Column("book_title")]
+            public string BookTitle { get; set; }
+            [Column("book_author")]
+            public string BookAuthor { get; set; }
+            [Column("book_genre")]
+            public string BookGenre { get; set; }
+            [Column("book_year")]
+            public int BookYear { get; set; }
+            [Column("book_image_path")]
+            public string BookImagePath { get; set; }
+            public Book() { }
+            public Book(int id, string title, string author, string genre, int year, string imgPath)
+            {
+                BookId = id;
+                BookTitle = title;
+                BookAuthor = author;
+                BookGenre = genre;
+                BookYear = year;
+                BookImagePath = imgPath;
+            }
+            public override bool Equals(object obj)
+            {
+                if (obj is Book other)
+                {
+                    return BookTitle == other.BookTitle && BookAuthor == other.BookAuthor;
+                }
+                return false;
+            }
+
+            public override int GetHashCode()
+            {
+                return HashCode.Combine(BookTitle, BookAuthor);
+            }
+        }
+        public class AppDbContext : DbContext //config file
+        {
+            public AppDbContext() : base()
+            {
+                Database.EnsureCreated();
+            }
+            public DbSet<Book> Books { get; set; }
+            protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
+            {
+                optionsBuilder.UseSqlServer(@"Data Source=DUZHIK; Initial Catalog=LIBRARY_DB; TrustServerCertificate=True; Integrated Security=True;");
+            }
+        }
+        private void LoadBooks()
+        {
+            try
+            {
+                using (var context = new AppDbContext())
+                {
+                    var books = context.Books.ToList();
+                    foreach (var book in books)
+                    {
+                        BookCard bookCard = new()
+                        {
+                            BookTitle = book.BookTitle,
+                            BookAuthor = book.BookAuthor,
+                            BookImagePath = book.BookImagePath
+                        };
+                        BookContainer.Children.Add(bookCard);
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
+            }
+        }
+        private void BackToHomePageButoon_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                mainWindow.Visibility = Visibility.Visible;
+                this.Visibility = Visibility.Hidden;
+            }
+            catch (Exception ex) { MessageBox.Show(ex.Message); }
+        }
+        private void FavoritesPageButoon_Click(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                favoritesWindow.RefreshFavorites();
+                favoritesWindow.Visibility = Visibility.Visible;
+                this.Visibility = Visibility.Hidden;
+            }
+            catch (Exception ex) { MessageBox.Show(ex.Message); }
+        }
+
+        private void Button_Click(object sender, RoutedEventArgs e)
+        {
+            AddBook addBook = new AddBook();
+            addBook.Show();
+        }
+        
+        private void Button_Click_1(object sender, RoutedEventArgs e)
+        {
+            RemoveBook removeBook = new RemoveBook();
+            removeBook.Show();
+        }
+
+        private void TextBox_TextChanged(object sender, System.Windows.Controls.TextChangedEventArgs e)
+        {
+            if (SearchText.Text.Length < 0)
+            {
+                LoadBooks();
+            }
+        }
+
+        private void Button_Click_2(object sender, RoutedEventArgs e)
+        {
+            string searchItem = SearchText.Text.ToLower();
+            SearchBooks(searchItem);
+        }
+        private void SearchBooks(string searchItem="")
+        {
+            BookContainer.Children.Clear();
+
+            try
+            {
+                using (var context = new AppDbContext())
+                {
+                    var books = context.Books.Where(b => b.BookTitle.ToLower().Contains(searchItem)).ToList();
+                    foreach (var book in books)
+                    {
+                        BookCard bookCard = new()
+                        {
+                            BookTitle = book.BookTitle,
+                            BookAuthor = book.BookAuthor,
+                            BookImagePath = book.BookImagePath
+                        };
+                        BookContainer.Children.Add(bookCard);
+                    }
+                }
+            }
+            catch (Exception ex) { MessageBox.Show(ex.Message); }
+        }
+        private void Button_Click_3(object sender, RoutedEventArgs e)
+        {
+            SortBooks(isSorted: true);
+        }
+        private void SortBooks(bool isSorted = false)
+        {
+            BookContainer.Children.Clear();
+
+            try
+            {
+                using (var context = new AppDbContext())
+                {
+                    var booksQuery = context.Books.AsQueryable();
+
+                    var books = isSorted ?
+                        booksQuery.OrderBy(b => b.BookTitle).ToList() : booksQuery.ToList();
+
+                    foreach (var book in books)
+                    {
+                        BookCard bookCard = new()
+                        {
+                            BookTitle = book.BookTitle,
+                            BookAuthor = book.BookAuthor,
+                            BookImagePath = book.BookImagePath
+                        };
+                        BookContainer.Children.Add(bookCard);
+                    }
+                }
+            }
+            catch (Exception ex) { MessageBox.Show(ex.Message); }
+        }
+        private void EditBookCanExecute(object sender, CanExecuteRoutedEventArgs e)
+        {
+            // Команда EditBook может быть выполнена, если выбрана книга для редактирования
+            e.CanExecute = !string.IsNullOrWhiteSpace(SearchText.Text);
+        }
+        private void edit_Click(object sender, RoutedEventArgs e)
+        {
+            string bookTitle = SearchText.Text.Trim(); // Получаем текст из поля поиска
+
+            if (string.IsNullOrWhiteSpace(bookTitle))
+            {
+                MessageBox.Show("Пожалуйста, введите название книги для редактирования.");
+                return;
+            }
+
+            // Поиск книги в контейнере
+            var bookCard = BookContainer.Children
+                .OfType<BookCard>()
+                .FirstOrDefault(b => b.BookTitle.Equals(bookTitle, StringComparison.OrdinalIgnoreCase));
+
+            if (bookCard != null)
+            {
+                EditBook editBook = new EditBook(bookCard.BookTitle);
+                editBook.Show();
+            }
+            else
+            {
+                MessageBox.Show("Книга не найдена.");
+            }
+        }
+        private void EditBookExecuted(object sender, ExecutedRoutedEventArgs e)
+        {
+            string bookTitle = SearchText.Text.Trim(); // Получаем текст из поля поиска
+
+            // Поиск книги в контейнере
+            var bookCard = BookContainer.Children
+                .OfType<BookCard>()
+                .FirstOrDefault(b => b.BookTitle.Equals(bookTitle, StringComparison.OrdinalIgnoreCase));
+
+            if (bookCard != null)
+            {
+                EditBook editBook = new EditBook(bookCard.BookTitle);
+                editBook.Show();
+            }
+            else
+            {
+                MessageBox.Show("Книга не найдена.");
+            }
+        }
+    }
+}

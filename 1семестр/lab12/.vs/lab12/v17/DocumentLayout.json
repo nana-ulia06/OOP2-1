@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\lab12\\lab12\\dusdiskinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|solutionrelative:lab12\\dusdiskinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\lab12\\lab12\\dusfileinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|solutionrelative:lab12\\dusfileinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\lab12\\lab12\\duslog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|solutionrelative:lab12\\duslog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\lab12\\lab12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|solutionrelative:lab12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\lab12\\lab12\\dusfilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0A13984D-F1AB-4112-9A0A-276E3734ED82}|lab12\\lab12.csproj|solutionrelative:lab12\\dusfilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DUSDiskInfo.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSDiskInfo.cs",
+              "RelativeDocumentMoniker": "lab12\\DUSDiskInfo.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSDiskInfo.cs",
+              "RelativeToolTip": "lab12\\DUSDiskInfo.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T16:24:17.617Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DUSFileInfo.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSFileInfo.cs",
+              "RelativeDocumentMoniker": "lab12\\DUSFileInfo.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSFileInfo.cs",
+              "RelativeToolTip": "lab12\\DUSFileInfo.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAgwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T16:24:03.061Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DUSFileManager.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSFileManager.cs",
+              "RelativeDocumentMoniker": "lab12\\DUSFileManager.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSFileManager.cs",
+              "RelativeToolTip": "lab12\\DUSFileManager.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwFMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-27T08:27:58.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DUSLog.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSLog.cs",
+              "RelativeDocumentMoniker": "lab12\\DUSLog.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\DUSLog.cs",
+              "RelativeToolTip": "lab12\\DUSLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-25T08:42:46.325Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\Program.cs",
+              "RelativeDocumentMoniker": "lab12\\Program.cs",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\lab12\\lab12\\Program.cs",
+              "RelativeToolTip": "lab12\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-11-20T16:00:44.427Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

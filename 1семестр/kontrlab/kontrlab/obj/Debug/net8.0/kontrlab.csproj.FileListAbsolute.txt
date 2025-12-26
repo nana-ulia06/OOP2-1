@@ -1,0 +1,14 @@
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\bin\Debug\net8.0\kontrlab.exe
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\bin\Debug\net8.0\kontrlab.deps.json
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\bin\Debug\net8.0\kontrlab.runtimeconfig.json
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\bin\Debug\net8.0\kontrlab.dll
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\bin\Debug\net8.0\kontrlab.pdb
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\kontrlab.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\kontrlab.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\kontrlab.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\kontrlab.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\kontrlab.dll
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\refint\kontrlab.dll
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\kontrlab.pdb
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\kontrlab.genruntimeconfig.cache
+D:\Университет\2 курс\ООП\kontrlab\kontrlab\obj\Debug\net8.0\ref\kontrlab.dll

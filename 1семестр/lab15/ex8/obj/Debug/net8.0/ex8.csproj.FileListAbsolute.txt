@@ -1,0 +1,14 @@
+D:\Университет\2 курс\ООП\lab15\ex8\bin\Debug\net8.0\ex8.exe
+D:\Университет\2 курс\ООП\lab15\ex8\bin\Debug\net8.0\ex8.deps.json
+D:\Университет\2 курс\ООП\lab15\ex8\bin\Debug\net8.0\ex8.runtimeconfig.json
+D:\Университет\2 курс\ООП\lab15\ex8\bin\Debug\net8.0\ex8.dll
+D:\Университет\2 курс\ООП\lab15\ex8\bin\Debug\net8.0\ex8.pdb
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ex8.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ex8.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ex8.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ex8.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ex8.dll
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\refint\ex8.dll
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ex8.pdb
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ex8.genruntimeconfig.cache
+D:\Университет\2 курс\ООП\lab15\ex8\obj\Debug\net8.0\ref\ex8.dll

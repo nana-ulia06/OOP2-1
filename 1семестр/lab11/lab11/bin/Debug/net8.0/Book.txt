@@ -1,0 +1,40 @@
+Assembly Name: lab11, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null
+Public Constructors: True
+Public Methods: 
+get_Id
+get_Title
+set_Title
+get_Author
+set_Author
+get_PublishingHouse
+set_PublishingHouse
+get_YearOfPublish
+set_YearOfPublish
+get_TypeOfBinding
+set_TypeOfBinding
+get_CountOfPages
+set_CountOfPages
+get_Cost
+set_Cost
+ToString
+GetType
+Equals
+GetHashCode
+Props and fields: 
+Id
+Title
+Author
+PublishingHouse
+YearOfPublish
+TypeOfBinding
+CountOfPages
+Cost
+Id
+Title
+Author
+PublishingHouse
+YearOfPublish
+TypeOfBinding
+CountOfPages
+Cost
+Realise Interface: 

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Price>20</Price>
+  <Title>English in college</Title>
+  <Author>BelSTU</Author>
+  <PublicYear>2024</PublicYear>
+  <PublicHouse>Library of BelSTU</PublicHouse>
+  <Genre>Study literature</Genre>
+  <Subject>English</Subject>
+</TextBook>

@@ -1,0 +1,29 @@
+<Books>
+  <Book>
+    <Title>English in college</Title>
+    <Author>BelSTU</Author>
+    <PublicHouse>Library of BelSTU</PublicHouse>
+    <PublicYear>2024</PublicYear>
+    <Price>21</Price>
+    <Genre>Study literature</Genre>
+    <Subject>English</Subject>
+  </Book>
+  <Book>
+    <Title>Math in college</Title>
+    <Author>BelSTU</Author>
+    <PublicHouse>Library of BelSTU</PublicHouse>
+    <PublicYear>2022</PublicYear>
+    <Price>20</Price>
+    <Genre>Study literature</Genre>
+    <Subject>Math</Subject>
+  </Book>
+  <Book>
+    <Title>Programming in college</Title>
+    <Author>BelSTU</Author>
+    <PublicHouse>Library of BelSTU</PublicHouse>
+    <PublicYear>2024</PublicYear>
+    <Price>18</Price>
+    <Genre>Study literature</Genre>
+    <Subject>C#</Subject>
+  </Book>
+</Books>

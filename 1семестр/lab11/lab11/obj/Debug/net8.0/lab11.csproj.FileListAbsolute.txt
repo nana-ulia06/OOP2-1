@@ -1,0 +1,28 @@
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\lab11.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\lab11.AssemblyInfoInputs.cache
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\lab11.AssemblyInfo.cs
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\lab11.csproj.CoreCompileInputs.cache
+C:\Users\U\source\repos\lab11\lab11\bin\Debug\net8.0\lab11.exe
+C:\Users\U\source\repos\lab11\lab11\bin\Debug\net8.0\lab11.deps.json
+C:\Users\U\source\repos\lab11\lab11\bin\Debug\net8.0\lab11.runtimeconfig.json
+C:\Users\U\source\repos\lab11\lab11\bin\Debug\net8.0\lab11.dll
+C:\Users\U\source\repos\lab11\lab11\bin\Debug\net8.0\lab11.pdb
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\lab11.dll
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\refint\lab11.dll
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\lab11.pdb
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\lab11.genruntimeconfig.cache
+C:\Users\U\source\repos\lab11\lab11\obj\Debug\net8.0\ref\lab11.dll
+D:\Университет\2 курс\ООП\lab11\lab11\bin\Debug\net8.0\lab11.exe
+D:\Университет\2 курс\ООП\lab11\lab11\bin\Debug\net8.0\lab11.deps.json
+D:\Университет\2 курс\ООП\lab11\lab11\bin\Debug\net8.0\lab11.runtimeconfig.json
+D:\Университет\2 курс\ООП\lab11\lab11\bin\Debug\net8.0\lab11.dll
+D:\Университет\2 курс\ООП\lab11\lab11\bin\Debug\net8.0\lab11.pdb
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\lab11.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\lab11.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\lab11.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\lab11.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\lab11.dll
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\refint\lab11.dll
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\lab11.pdb
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\lab11.genruntimeconfig.cache
+D:\Университет\2 курс\ООП\lab11\lab11\obj\Debug\net8.0\ref\lab11.dll

@@ -1,0 +1,14 @@
+D:\Университет\2 курс\ООП\lab13\lab13\bin\Debug\net8.0\lab13.exe
+D:\Университет\2 курс\ООП\lab13\lab13\bin\Debug\net8.0\lab13.deps.json
+D:\Университет\2 курс\ООП\lab13\lab13\bin\Debug\net8.0\lab13.runtimeconfig.json
+D:\Университет\2 курс\ООП\lab13\lab13\bin\Debug\net8.0\lab13.dll
+D:\Университет\2 курс\ООП\lab13\lab13\bin\Debug\net8.0\lab13.pdb
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\lab13.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\lab13.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\lab13.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\lab13.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\lab13.dll
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\refint\lab13.dll
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\lab13.pdb
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\lab13.genruntimeconfig.cache
+D:\Университет\2 курс\ООП\lab13\lab13\obj\Debug\net8.0\ref\lab13.dll

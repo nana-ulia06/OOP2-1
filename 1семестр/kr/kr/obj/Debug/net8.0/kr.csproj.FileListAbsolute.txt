@@ -1,0 +1,14 @@
+D:\Университет\2 курс\ООП\kr\kr\bin\Debug\net8.0\kr.exe
+D:\Университет\2 курс\ООП\kr\kr\bin\Debug\net8.0\kr.deps.json
+D:\Университет\2 курс\ООП\kr\kr\bin\Debug\net8.0\kr.runtimeconfig.json
+D:\Университет\2 курс\ООП\kr\kr\bin\Debug\net8.0\kr.dll
+D:\Университет\2 курс\ООП\kr\kr\bin\Debug\net8.0\kr.pdb
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\kr.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\kr.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\kr.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\kr.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\kr.dll
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\refint\kr.dll
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\kr.pdb
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\kr.genruntimeconfig.cache
+D:\Университет\2 курс\ООП\kr\kr\obj\Debug\net8.0\ref\kr.dll

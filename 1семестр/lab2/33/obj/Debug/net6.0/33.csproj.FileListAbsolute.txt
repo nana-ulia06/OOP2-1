@@ -1,0 +1,4 @@
+D:\Университет\2 курс\ООП\lab2\33\obj\Debug\net6.0\33.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\lab2\33\obj\Debug\net6.0\33.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\lab2\33\obj\Debug\net6.0\33.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\lab2\33\obj\Debug\net6.0\33.csproj.CoreCompileInputs.cache

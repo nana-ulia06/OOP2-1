@@ -1,0 +1,28 @@
+C:\Users\U\source\repos\lab9\lab9\bin\Debug\net8.0\lab9.exe
+C:\Users\U\source\repos\lab9\lab9\bin\Debug\net8.0\lab9.deps.json
+C:\Users\U\source\repos\lab9\lab9\bin\Debug\net8.0\lab9.runtimeconfig.json
+C:\Users\U\source\repos\lab9\lab9\bin\Debug\net8.0\lab9.dll
+C:\Users\U\source\repos\lab9\lab9\bin\Debug\net8.0\lab9.pdb
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\lab9.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\lab9.AssemblyInfoInputs.cache
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\lab9.AssemblyInfo.cs
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\lab9.csproj.CoreCompileInputs.cache
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\lab9.dll
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\refint\lab9.dll
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\lab9.pdb
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\lab9.genruntimeconfig.cache
+C:\Users\U\source\repos\lab9\lab9\obj\Debug\net8.0\ref\lab9.dll
+D:\Университет\2 курс\ООП\lab9\lab9\bin\Debug\net8.0\lab9.exe
+D:\Университет\2 курс\ООП\lab9\lab9\bin\Debug\net8.0\lab9.deps.json
+D:\Университет\2 курс\ООП\lab9\lab9\bin\Debug\net8.0\lab9.runtimeconfig.json
+D:\Университет\2 курс\ООП\lab9\lab9\bin\Debug\net8.0\lab9.dll
+D:\Университет\2 курс\ООП\lab9\lab9\bin\Debug\net8.0\lab9.pdb
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\lab9.GeneratedMSBuildEditorConfig.editorconfig
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\lab9.AssemblyInfoInputs.cache
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\lab9.AssemblyInfo.cs
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\lab9.csproj.CoreCompileInputs.cache
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\lab9.dll
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\refint\lab9.dll
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\lab9.pdb
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\lab9.genruntimeconfig.cache
+D:\Университет\2 курс\ООП\lab9\lab9\obj\Debug\net8.0\ref\lab9.dll

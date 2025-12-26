@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\\u043E\u043E\u043F2\u0441\u0435\u043C\\bookshop\\bookshop\\bookshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|solutionrelative:bookshop\\bookshop.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\\u043E\u043E\u043F2\u0441\u0435\u043C\\bookshop\\bookshop\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|solutionrelative:bookshop\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\\u043E\u043E\u043F2\u0441\u0435\u043C\\bookshop\\bookshop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|solutionrelative:bookshop\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|d:\\\u0443\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u043E\u043E\u043F\\\u043E\u043E\u043F2\u0441\u0435\u043C\\bookshop\\bookshop\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ABD672D9-E6D8-4724-AFBE-8BEBC2CB04D9}|bookShop\\bookShop.csproj|solutionrelative:bookshop\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 547,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "bookShop.csproj",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\bookShop.csproj",
+              "RelativeDocumentMoniker": "bookShop\\bookShop.csproj",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\bookShop.csproj",
+              "RelativeToolTip": "bookShop\\bookShop.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-03-29T14:12:59.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Window1.xaml",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\Window1.xaml",
+              "RelativeDocumentMoniker": "bookShop\\Window1.xaml",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\Window1.xaml",
+              "RelativeToolTip": "bookShop\\Window1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-28T19:58:38.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Window2.xaml",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\Window2.xaml",
+              "RelativeDocumentMoniker": "bookShop\\Window2.xaml",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\Window2.xaml",
+              "RelativeToolTip": "bookShop\\Window2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-28T19:33:43.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "bookShop\\MainWindow.xaml",
+              "ToolTip": "D:\\\u0423\u043D\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\\2 \u043A\u0443\u0440\u0441\\\u041E\u041E\u041F\\\u041E\u041E\u041F2\u0441\u0435\u043C\\bookShop\\bookShop\\MainWindow.xaml",
+              "RelativeToolTip": "bookShop\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-28T19:31:18.794Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 253,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{a80febb4-e7e0-4147-b476-21aaf2453969}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

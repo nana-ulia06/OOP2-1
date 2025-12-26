@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<DataContainer>
+  <Addresses>
+    <Address>
+      <City>минск</City>
+      <District>ленинский</District>
+      <Street>белорусская</Street>
+      <HouseNumber>21</HouseNumber>
+      <BuildingNumber>7</BuildingNumber>
+      <ApartNumber>13</ApartNumber>
+    </Address>
+    <Address>
+      <City>мосты</City>
+      <District>мостовский</District>
+      <Street>советская</Street>
+      <HouseNumber>9</HouseNumber>
+      <BuildingNumber>1</BuildingNumber>
+      <ApartNumber>1</ApartNumber>
+    </Address>
+  </Addresses>
+</DataContainer>

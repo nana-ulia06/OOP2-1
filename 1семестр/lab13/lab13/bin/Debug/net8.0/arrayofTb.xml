@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfTextBook xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <TextBook>
+    <Price>15</Price>
+    <Title>Algebra Basics</Title>
+    <Author>BelSTU</Author>
+    <PublicYear>2022</PublicYear>
+    <PublicHouse>Library BelSTU</PublicHouse>
+    <Genre>Education</Genre>
+    <Subject>Math</Subject>
+  </TextBook>
+  <TextBook>
+    <Price>20</Price>
+    <Title>Physics 101</Title>
+    <Author>BelSTU</Author>
+    <PublicYear>2022</PublicYear>
+    <PublicHouse>Library BelSTU</PublicHouse>
+    <Genre>Science</Genre>
+    <Subject>Physics</Subject>
+  </TextBook>
+  <TextBook>
+    <Price>18</Price>
+    <Title>World History</Title>
+    <Author>BelSTU</Author>
+    <PublicYear>2022</PublicYear>
+    <PublicHouse>Library BelSTU</PublicHouse>
+    <Genre>History</Genre>
+    <Subject>History</Subject>
+  </TextBook>
+  <TextBook>
+    <Price>25</Price>
+    <Title>C# Basics</Title>
+    <Author>BelSTU</Author>
+    <PublicYear>2022</PublicYear>
+    <PublicHouse>Library BelSTU</PublicHouse>
+    <Genre>Technology</Genre>
+    <Subject>Programming</Subject>
+  </TextBook>
+</ArrayOfTextBook>
